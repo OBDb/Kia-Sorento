@@ -1,0 +1,5 @@
+command_id: 7E0.0193
+test_cases:
+- expected_values:
+    MI_TIME_CUM_SUP: 0
+  response: '7E803419300'
