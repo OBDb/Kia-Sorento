@@ -1,0 +1,15 @@
+command_id: 7D6.7DE.2106
+test_cases:
+- expected_values:
+    SORENTO_FL_TP: 0
+    SORENTO_FL_TT: -50
+    SORENTO_FR_TP: 0
+    SORENTO_FR_TT: -50
+    SORENTO_RL_TP: 0
+    SORENTO_RL_TT: -50
+    SORENTO_RR_TP: 0
+    SORENTO_RR_TT: -50
+  response: |-
+    7DE1012610600000100
+    7DE2100000100000001
+    7DE2200000001003535
