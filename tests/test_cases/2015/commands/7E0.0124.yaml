@@ -10,13 +10,13 @@ test_cases:
   response: 7E8064124FA1A11F4
 - expected_values:
     LAMBDA11_VOLT: 1.99
-    O2S11_VOLT: 0.5918
-  response: 7E8064124FFFF12F0
+    O2S11_VOLT: 0.57678
+  response: 7E8064124FFFF1275
 - expected_values:
     LAMBDA11_VOLT: 1.99
     O2S11_VOLT: 0.59399
   response: 7E8064124FFFF1302
 - expected_values:
     LAMBDA11_VOLT: 1.99
-    O2S11_VOLT: 0.64478
-  response: 7E8064124FFFF14A2
+    O2S11_VOLT: 0.72363
+  response: 7E8064124FFFF1728
