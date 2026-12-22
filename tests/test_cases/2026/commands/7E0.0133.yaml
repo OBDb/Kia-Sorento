@@ -7,5 +7,8 @@ test_cases:
     BARO: 90
   response: 7E80341335A
 - expected_values:
+    BARO: 98
+  response: '7E803413362'
+- expected_values:
     BARO: 99
   response: '7E803413363'
